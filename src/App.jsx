@@ -4,7 +4,6 @@ import "./App.css";
 function App() {
   const [formData, setFormData] = useState({
     fullName: "",
-    mobile: "",
     date: "",
     kittiyaVeed: "",
     kittathaVeed: "",
@@ -26,7 +25,6 @@ function App() {
 NEW FORM SUBMISSION
 
 Full Name: ${formData.fullName}
-Mobile: ${formData.mobile}
 Date: ${formData.date}
 Kittiya Veed: ${formData.kittiyaVeed}
 Kittatha Veed: ${formData.kittathaVeed}
@@ -50,16 +48,6 @@ Rupees: ₹${formData.rupees}
           name="fullName"
           placeholder="Enter full name"
           value={formData.fullName}
-          onChange={handleChange}
-          required
-        />
-
-        <label>Mobile Number</label>
-        <input
-          type="tel"
-          name="mobile"
-          placeholder="Enter mobile number"
-          value={formData.mobile}
           onChange={handleChange}
           required
         />
